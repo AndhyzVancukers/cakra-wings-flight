@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #10182e; overflow: hidden; }
+body { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #f4ead2; }
+#stage { position: relative; width: 100vw; height: 100vh; }
+#sky { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#panel {
+  position: absolute; left: 34px; top: 50%; transform: translateY(-50%);
+  width: 330px; padding: 26px 28px 22px; border-radius: 18px;
+  background: linear-gradient(160deg, rgba(16,24,52,.88), rgba(52,28,54,.84));
+  border: 1px solid rgba(255,196,110,.45);
+  box-shadow: 0 24px 60px rgba(0,0,0,.5);
+}
+#panel.hidden { display: none; }
+#panel h1 { margin: 0; font-size: 40px; letter-spacing: 3px; color: #ffd98a; }
+.tag { margin: 4px 0 18px; color: #bcd3ff; letter-spacing: 1px; }
+.missions { display: grid; gap: 9px; }
+.missions button {
+  text-align: left; padding: 12px 14px; border-radius: 10px; cursor: pointer;
+  border: 1px solid rgba(255,217,138,.55); background: rgba(255,176,84,.14);
+  color: #fff3d6; font-size: 16px; font-weight: 700;
+}
+.missions button:hover { background: rgba(255,176,84,.34); }
+.keys { list-style: none; padding: 0; margin: 18px 0 10px; line-height: 1.75; color: #d9e4ff; }
+.keys b { color: #ffd98a; }
+.hint { color: #a9bce0; font-size: 14px; line-height: 1.55; margin-bottom: 0; }
+#toast {
+  position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%);
+  padding: 10px 22px; border-radius: 999px; font-weight: 800; letter-spacing: 1px;
+  background: rgba(12,18,40,.82); border: 1px solid rgba(255,217,138,.6);
+  color: #ffe9b8; opacity: 0; transition: opacity .25s; pointer-events: none;
+}
+#toast.show { opacity: 1; }

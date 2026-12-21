@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cakra Wings — Lantern Archipelago Flight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720"></canvas>
+  <section id="panel">
+    <h1>CAKRA WINGS</h1>
+    <p class="tag">Lantern Archipelago mail run</p>
+    <div class="missions">
+      <button data-mission="rings">1 · Lantern Ring Run</button>
+      <button data-mission="post">2 · Island Post Tour</button>
+      <button data-mission="free">3 · Free Dusk Flight</button>
+    </div>
+    <ul class="keys">
+      <li><b>W/S</b> throttle</li>
+      <li><b>↑ ↓ ← →</b> pitch &amp; bank</li>
+      <li><b>A/D</b> rudder</li>
+      <li><b>C</b> camera · <b>Space</b> brake</li>
+      <li><b>R</b> restart · <b>P</b> pause</li>
+    </ul>
+    <p class="hint">Thread every glowing ring, mind the fuel gauge,<br>and put her down gently on the lantern runway.</p>
+  </section>
+  <div id="toast"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
